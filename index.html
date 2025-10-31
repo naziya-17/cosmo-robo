@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cosmo Robo — Autonomous Retail Robotics</title>
+  <meta name="description" content="Cosmo Robo automates in-store operations: shelf scanning, inventory alerts, and customer guidance to boost sales and cut costs.">
+  <link rel="icon" href="data:;base64,iVBORw0KGgo=">
+  <style>
+    :root{--bg:#0f1724;--card:#0b1220;--accent:#6ee7b7;--muted:#94a3b8}
+    *{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,Arial;color:#e6eef6;background:linear-gradient(180deg,#071023 0%,#071428 100%);-webkit-font-smoothing:antialiased}
+    .container{max-width:1100px;margin:0 auto;padding:24px}
+    header{padding:12px 0}
+    nav{display:flex;align-items:center;justify-content:space-between}
+    .brand{display:flex;gap:12px;align-items:center;font-weight:700}
+    .logo{width:48px;height:48px;border-radius:10px;background:linear-gradient(135deg,#07212a,var(--accent));display:flex;align-items:center;justify-content:center;color:#05221a}
+    .nav-links{display:flex;gap:16px;align-items:center}
+    .nav-links a{color:var(--muted);text-decoration:none}
+    .cta{background:var(--accent);color:#042017;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:600}
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:32px;align-items:center;padding:48px 0}
+    h1{font-size:32px;margin:0 0 10px}
+    .lead{color:var(--muted);margin:0 0 18px}
+    .buttons{display:flex;gap:12px}
+    .card{background:linear-gradient(180deg,#071628,rgba(255,255,255,0.02));border-radius:12px;padding:18px;border:1px solid rgba(255,255,255,0.03)}
+    .mock{height:260px;border-radius:10px;display:flex;flex-direction:column;justify-content:center;align-items:center;color:var(--muted);font-weight:600}
+    .features{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px}
+    .feature{padding:14px;border-radius:10px;background:var(--card);text-align:center}
+    .feature h4{margin:0 0 8px}
+    .feature p{margin:0;color:var(--muted);font-size:14px}
+    .video-pitch{margin-top:28px;padding:16px;border-radius:10px;background:linear-gradient(180deg,#061827,rgba(255,255,255,0.02));}
+    .footer{margin-top:42px;padding:24px 0;color:var(--muted);font-size:14px}
+    @media (max-width:900px){.hero{grid-template-columns:1fr}.features{grid-template-columns:1fr 1fr}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <div class="brand"><div class="logo">CR</div><div>Cosmo Robo</div></div>
+        <div class="nav-links">
+          <a href="#features">Features</a>
+          <a href="#pitch">Pitch</a>
+          <a class="cta" href="#contact">Book Demo</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <h1>Cosmo Robo — The in-store robot that sees, reports, and helps</h1>
+        <p class="lead">Reduce out-of-stock instances, speed up shelf audits, and give customers hands-free guidance. Cosmo Robo autonomously scans shelves, updates inventory in real time, and notifies staff — while collecting analytics that increase sales.</p>
+        <div class="buttons">
+          <a class="cta" href="#contact">Request a Demo</a>
+          <a style="color:var(--muted);text-decoration:none;padding:10px 14px;border-radius:10px;border:1px solid rgba(255,255,255,0.03)" href="#features">See Features</a>
+        </div>
+
+        <div class="features" id="features">
+          <div class="feature">
+            <h4>Real-time Inventory</h4>
+            <p>Automated shelf scanning detects stock-outs and misplacements instantly.</p>
+          </div>
+          <div class="feature">
+            <h4>Customer Assistance</h4>
+            <p>Interactive guide helps customers find products and promotions.</p>
+          </div>
+          <div class="feature">
+            <h4>Actionable Insights</h4>
+            <p>Dashboards show product performance, footfall patterns, and planogram compliance.</p>
+          </div>
+        </div>
+
+      </div>
+
+      <aside>
+        <div class="card">
+          <div class="mock">Product mock / video thumbnail</div>
+          <div style="margin-top:12px;color:var(--muted);font-size:14px">Cosmo Robo — compact, autonomous, camera + LIDAR, cloud analytics.</div>
+        </div>
+
+        <div style="margin-top:12px" class="card">
+          <strong>Quick stats</strong>
+          <div style="display:flex;gap:12px;margin-top:10px">
+            <div style="flex:1;text-align:center"><div style="font-weight:700">40%</div><div style="font-size:13px;color:var(--muted)">Time saved</div></div>
+            <div style="flex:1;text-align:center"><div style="font-weight:700">90%</div><div style="font-size:13px;color:var(--muted)">Fewer manual errors</div></div>
+            <div style="flex:1;text-align:center"><div style="font-weight:700">↑ Sales</div><div style="font-size:13px;color:var(--muted)">Better availability</div></div>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <section id="pitch" class="video-pitch">
+      <h3>45–60s Video Pitch (Use this script to record)</h3>
+      <p style="color:var(--muted);font-size:15px;margin-top:8px">
+        Hi there! Are you losing sales to out-of-stock shelves and inefficient audits? Meet <strong>Cosmo Robo</strong> — an autonomous in-store assistant that scans shelves, alerts staff to shortages, and guides customers to the right product. It cuts manual audit time by up to 40%, reduces errors, and gives you analytics to restock smarter. Ready to eliminate stock-outs and boost sales? Book a quick 10-minute demo to see Cosmo Robo in action.
+      </p>
+      <div style="margin-top:10px;color:var(--muted);font-size:13px">(This script is ~750 characters — ideal for a 50–55 second recording.)</div>
+    </section>
+
+    <section id="contact" style="margin-top:26px">
+      <div class="card">
+        <h3>Get started</h3>
+        <p style="color:var(--muted)">Schedule an on-site demo or request pricing for pilots. We offer flexible deployment: monthly pilots, lease, or purchase.</p>
+        <p style="margin-top:12px"><a class="cta" href="mailto:hello@cosmorobo.com">hello@cosmorobo.com</a> <span style="color:var(--muted);margin-left:12px">• +91 90000 00000</span></p>
+      </div>
+    </section>
+
+    <footer class="footer">
+      © Cosmo Robo — Built for retail teams who want fewer stock-outs and happier customers.
+    </footer>
+  </main>
+</body>
+</html>
